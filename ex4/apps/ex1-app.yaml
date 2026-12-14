@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<USERNAME>/devops-lesson8-argocd.git
+    repoURL: https://github.com/tomerrusso/devops-lesson8-argocd.git
     path: ex1
     targetRevision: HEAD
   destination:
